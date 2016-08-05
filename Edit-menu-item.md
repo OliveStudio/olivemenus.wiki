@@ -1,0 +1,2 @@
+Here you can edit several things about each particular menu item displayed. Just click on the little arrow to open the panel and you can edit the name under which your chosen page will be displayed on front end, you can give each menu entry or it's parent element a class and you can choose to customize your menu with even more advanced options by adding data items. The original page title will still be displayed for every menu entry, with a link to the corresponding page.
+
