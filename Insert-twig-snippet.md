@@ -1,0 +1,1 @@
+Under the Templating code section you will find the twig snippet for that particular menu. You need to copy it and embed it into a template file of your choosing. That's it! Now go to the front end page and see for yourself.
