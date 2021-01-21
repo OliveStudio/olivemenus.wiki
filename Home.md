@@ -9,4 +9,5 @@ Welcome to the Olivemenus wiki!
 * [Assign data attribute](https://github.com/OliveStudio/olivemenus/wiki/07.-Assign-data-attribute)
 * [Edit menu structure](https://github.com/OliveStudio/olivemenus/wiki/08.-Edit-menu-structure)
 
-<div style="text-align: right">[Introduction &rarr;](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction)</div>
+[Introduction &rarr;](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction)
+<p align='right'>TExt/p>
