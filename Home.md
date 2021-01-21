@@ -10,4 +10,4 @@ Welcome to the Olivemenus wiki!
 * [Edit menu structure](https://github.com/OliveStudio/olivemenus/wiki/08.-Edit-menu-structure)
 
 <div dir="rtl">[Introduction &rarr;](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction)</div>
-<p><a dir="rtl" href="https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction">Introduction &rarr;</p>
+<p align="right"><a href="https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction">Introduction &rarr;</p>
