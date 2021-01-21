@@ -10,9 +10,9 @@ Welcome to the Olivemenus wiki!
 * [Edit menu structure](https://github.com/OliveStudio/olivemenus/wiki/08.-Edit-menu-structure)
 
 <p align="right"><a href="https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction">Introduction &rarr;</p>
-<table border="0" cellpadding="0" cellspacing="0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
 	<tr>
-		<td align="left">&nbsp;</td>
-		<td align="right"><a href="https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction">Introduction &rarr;</a></td>
+		<td align="left" style="border: 0;">&nbsp;</td>
+		<td align="right" style="border: 0;"><a href="https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction">Introduction &rarr;</a></td>
 	</tr>
 </table>
