@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/OliveStudio/olivemenus/master/src/icon.svg" alt="" width="48" height="48">
+![Olive Menus by Olive Studio, with nested navigation in the Craft control panel](https://raw.githubusercontent.com/OliveStudio/olivemenus/master/resources/olive-menus-banner.png)
 
 [Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.1.1** on **Craft CMS 5**.
 
