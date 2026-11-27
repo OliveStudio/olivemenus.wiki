@@ -1,6 +1,6 @@
 ![Olive Menus by Olive Studio, with nested navigation in the Craft control panel](https://raw.githubusercontent.com/OliveStudio/olivemenus/master/resources/olive-menus-banner.png)
 
-[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.1.1** on **Craft CMS 5**.
+[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.2.0** on **Craft CMS 5**.
 
 ## Get started
 
@@ -10,11 +10,13 @@
 
 ## For content editors
 
-- [Edit labels, classes, and link targets](https://github.com/OliveStudio/olivemenus/wiki/05.-Edit-menu-item).
+- [Edit labels, link targets, and URL suffixes](https://github.com/OliveStudio/olivemenus/wiki/05.-Edit-menu-item).
+- [Fill a navigation group from a Craft section](https://github.com/OliveStudio/olivemenus/wiki/05.-Edit-menu-item#fill-a-group-from-a-craft-section).
 - [Reorder and nest menu items](https://github.com/OliveStudio/olivemenus/wiki/08.-Edit-menu-structure).
 
 ## For developers
 
+- [Render the current menu branch in Twig](https://github.com/OliveStudio/olivemenus/wiki/06.-Insert-Twig-snippet#related-links-and-submenus).
 - [Choose a menu structure for a multisite project](https://github.com/OliveStudio/olivemenus/wiki/02.-Overview).
 - [Query menus in GraphQL](https://github.com/OliveStudio/olivemenus/wiki/10.-GraphQL).
 - [Register custom element types](https://github.com/OliveStudio/olivemenus/wiki/11.-Element-types).
