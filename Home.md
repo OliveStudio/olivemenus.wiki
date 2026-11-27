@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/OliveStudio/olivemenus/master/src/icon.svg" alt="" width="48" height="48">
 
-[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.1** on **Craft CMS 5**.
+[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.1.1** on **Craft CMS 5**.
 
 ## Get started
 
@@ -16,7 +16,6 @@
 ## For developers
 
 - [Choose a menu structure for a multisite project](https://github.com/OliveStudio/olivemenus/wiki/02.-Overview).
-- [Import a menu from Verbb Navigation 3.x](https://github.com/OliveStudio/olivemenus/wiki/12.-Import-from-Verbb-Navigation).
 - [Query menus in GraphQL](https://github.com/OliveStudio/olivemenus/wiki/10.-GraphQL).
 - [Register custom element types](https://github.com/OliveStudio/olivemenus/wiki/11.-Element-types).
 - [Set data and ARIA attributes on menu items](https://github.com/OliveStudio/olivemenus/wiki/07.-Assign-data-attribute).
