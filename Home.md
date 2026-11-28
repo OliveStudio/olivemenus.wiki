@@ -23,4 +23,8 @@
 - [Set data and ARIA attributes on menu items](https://github.com/OliveStudio/olivemenus/wiki/07.-Assign-data-attribute).
 - [Check common setup and rendering issues](https://github.com/OliveStudio/olivemenus/wiki/09.-Troubleshooting).
 
+## Development preview
+
+Read the [editorial tools preview](https://github.com/OliveStudio/olivemenus/wiki/Editorial-Tools-Preview) for field layouts, site variants, drafts, revision history, visibility, menu transfer and mega menus.
+
 [Plugin Store](https://plugins.craftcms.com/olivemenus) · [Changelog](https://github.com/OliveStudio/olivemenus/blob/master/CHANGELOG.md) · [Report an issue](https://github.com/OliveStudio/olivemenus/issues)
