@@ -1,6 +1,6 @@
 ![Olive Menus by Olive Studio, with nested navigation in the Craft control panel](https://raw.githubusercontent.com/OliveStudio/olivemenus/master/resources/olive-menus-banner.png)
 
-[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.2.0** on **Craft CMS 5**.
+[Olive Menus](https://github.com/OliveStudio/olivemenus/wiki/01.-Introduction) is an open-source navigation builder for Craft CMS. Use this guide with **Olive Menus 5.3.0** on **Craft CMS 5**.
 
 ## Get started
 
@@ -23,8 +23,11 @@
 - [Set data and ARIA attributes on menu items](https://github.com/OliveStudio/olivemenus/wiki/07.-Assign-data-attribute).
 - [Check common setup and rendering issues](https://github.com/OliveStudio/olivemenus/wiki/09.-Troubleshooting).
 
-## Development preview
+## Editorial tools
 
-Read the [editorial tools preview](https://github.com/OliveStudio/olivemenus/wiki/Editorial-Tools-Preview) for field layouts, site variants, drafts, revision history, visibility, menu transfer and mega menus.
+- [Prepare drafts, preview changes, and restore revisions](https://github.com/OliveStudio/olivemenus/wiki/Drafts-and-Revisions).
+- [Add and edit native Craft fields](https://github.com/OliveStudio/olivemenus/wiki/Craft-Field-Layouts).
+- [Transfer menus and sync structure across sites](https://github.com/OliveStudio/olivemenus/wiki/Menu-Transfer-and-Site-Variants).
+- [Set visibility and build a mega menu](https://github.com/OliveStudio/olivemenus/wiki/Visibility-and-Mega-Menus).
 
 [Plugin Store](https://plugins.craftcms.com/olivemenus) · [Changelog](https://github.com/OliveStudio/olivemenus/blob/master/CHANGELOG.md) · [Report an issue](https://github.com/OliveStudio/olivemenus/issues)
